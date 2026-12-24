@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Our 2026 Recap ♥</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main id="app">
+      <section class="page active" id="opening">
+        <div class="top-controls">
+          <button
+            class="top-icon"
+            id="lock"
+            aria-label="A little love note"
+            title="Made just for you"
+          >
+            ♥</button
+          ><button
+            class="top-icon"
+            id="sound"
+            aria-label="Mute music"
+            title="Mute music"
+          >
+            ♪
+          </button>
+        </div>
+        <svg class="arc" viewBox="0 0 440 100" aria-label="Our 2026 Recap">
+          <defs><path id="titleArc" d="M 35 90 A 185 185 0 0 1 405 90" /></defs>
+          <text>
+            <textPath href="#titleArc" startOffset="50%" text-anchor="middle">
+              OUR 2026 RECAP
+            </textPath>
+          </text>
+        </svg>
+        <div class="vinyl-area">
+          <div class="vinyl paused" id="vinyl">
+            <div class="record-label">
+              <img
+                src="assets/cover.svg"
+                alt="Our favorite photo"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'grid';
+                "
+              /><span class="fallback">Our<br />Story</span>
+            </div>
+          </div>
+          <div class="tonearm" aria-hidden="true">
+            <span class="tone-pivot"></span><span class="tone-bar"></span
+            ><span class="tone-head"></span>
+          </div>
+          <span class="spindle"></span
+          ><button
+            class="icon pause"
+            id="pause"
+            aria-label="Play music"
+            title="Play song"
+          >
+            ▶
+          </button>
+        </div>
+        <svg
+          class="bottom-arc"
+          viewBox="0 0 440 100"
+          aria-label="These memories make me smile"
+        >
+          <defs><path id="bottomArc" d="M 36 10 Q 220 172 404 10" /></defs>
+          <text>
+            <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">
+              these memories make me smile
+            </textPath>
+          </text></svg
+        ><button class="primary" data-next>
+          Start our recap <span>→</span>
+        </button>
+        <p class="tiny">Made with all my love, just for you ♡</p>
+      </section>
+      <section class="page story" id="beginning">
+        <span class="eyebrow">CHAPTER ONE • THE BEGINNING</span>
+        <h1>How our 2026 began</h1>
+        <p>
+          Somehow, ordinary days became extraordinary simply because you were
+          part of them.
+        </p>
+        <div class="photo">
+          <img src="assets/beginning.jpg" alt="Our beginning" /><span
+            >Our first little moments ♡</span
+          >
+        </div>
+        <p>And every new day gave me another reason to choose you.</p>
+        <nav>
+          <button class="secondary" data-prev>← Back</button
+          ><button class="primary" data-next>Next chapter →</button>
+        </nav>
+      </section>
+      <section class="page story" id="memories">
+        <span class="eyebrow">CHAPTER TWO • THE MEMORIES</span>
+        <h1>Our favorite memories</h1>
+        <p>Every picture holds a moment I wish I could live twice.</p>
+        <div class="gallery">
+          <figure>
+            <img src="assets/memory1.jpg" alt="Memory one" />
+            <figcaption>The little adventures</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/memory2.jpg" alt="Memory two" />
+            <figcaption>The laughter</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/memory3.jpg" alt="Memory three" />
+            <figcaption>The days I never wanted to end</figcaption>
+          </figure>
+        </div>
+        <nav>
+          <button class="secondary" data-prev>← Back</button
+          ><button class="primary" data-next>Next chapter →</button>
+        </nav>
+      </section>
+      <section class="page story" id="little-things">
+        <span class="eyebrow">CHAPTER THREE • YOU</span>
+        <h1>Little things I love about you</h1>
+        <div class="cards">
+          <article>
+            ♡
+            <p>The way you make the simplest moments feel special.</p>
+          </article>
+          <article>
+            ♡
+            <p>How your smile can turn my whole day around.</p>
+          </article>
+          <article>
+            ♡
+            <p>The comfort of knowing I get to share my world with you.</p>
+          </article>
+          <article>
+            ♡
+            <p>
+              All the tiny things that make you wonderfully, unmistakably you.
+            </p>
+          </article>
+        </div>
+        <nav>
+          <button class="secondary" data-prev>← Back</button
+          ><button class="primary" data-next>Next chapter →</button>
+        </nav>
+      </section>
+      <section class="page story" id="beautiful">
+        <span class="eyebrow">CHAPTER FOUR • US</span>
+        <h1>Our most beautiful moments</h1>
+        <p>
+          Not every perfect moment was planned. Most of them just happened when
+          we were together.
+        </p>
+        <div class="gallery big">
+          <figure>
+            <img src="assets/moment1.jpg" alt="Beautiful moment one" />
+            <figcaption>My favorite place: beside you</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/moment2.jpg" alt="Beautiful moment two" />
+            <figcaption>One more memory to treasure</figcaption>
+          </figure>
+        </div>
+        <nav>
+          <button class="secondary" data-prev>← Back</button
+          ><button class="primary" data-next>One last thing →</button>
+        </nav>
+      </section>
+      <section class="page story" id="letter">
+        <span class="eyebrow">A LETTER FROM MY HEART</span>
+        <h1>To my favorite person,</h1>
+        <div class="letter">
+          <p>My love,</p>
+          <p>
+            If I could keep one thing from 2026 forever, it would be the feeling
+            of being with you.
+          </p>
+          <p>
+            Thank you for the laughter, the quiet moments, the adventures, and
+            even the ordinary days that became unforgettable because we shared
+            them.
+          </p>
+          <p>
+            I don't know everything the future holds, but I know I want to keep
+            making memories with you, one beautiful day at a time.
+          </p>
+          <p>
+            Here's to us, and to all the chapters still waiting to be written.
+          </p>
+          <p class="signature">Forever yours, ♥</p>
+        </div>
+        <button class="primary" id="restart">↻ Relive our recap</button>
+        <p class="tiny">The best part of 2026 was you.</p>
+      </section>
+    </main>
+    <audio id="music" src="assets/our-song.mp3" loop preload="none"></audio>
+    <script src="script.js"></script>
+  </body>
+</html>
